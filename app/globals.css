@@ -488,3 +488,7 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
 .sim-legend .exp::before, .sim-legend .now::before { content: ""; display: inline-block; width: 16px; height: 0; border-top: 2.4px solid var(--lime); vertical-align: middle; margin-right: 6px; }
 .sim-legend .now::before { border-top: 2px dashed var(--cyan); }
 .sim-note { font-size: .8rem; color: var(--muted); margin: 12px 0 0; }
+.check-choice.armed { outline: 2px solid var(--cyan); outline-offset: 3px; border-color: var(--cyan); }
+.kb-hint { font-size: .8rem; color: var(--muted); margin: -10px 0 18px; }
+.kb-hint kbd { font-family: var(--mono); font-size: .75rem; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 6px; margin: 0 2px; }
+@media (hover: none) { .kb-hint { display: none; } }
